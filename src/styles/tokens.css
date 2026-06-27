@@ -1,0 +1,34 @@
+/* ==========================================================================
+   Design tokens — russodev-site
+   Source of truth: docs/BUILD-SOP.md §3 (color) + §4 (type).
+   Radical minimalism: pure black + a single lavender accent. No orange,
+   no gradient. Hierarchy comes from weight + opacity, not extra hues.
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --bg: #000000; /* main background — both refs use pure black */
+  --surface: #0a0a0a; /* ticker band / subtle surfaces */
+  --cream: #faf5ea; /* OPTIONAL — one light breathing section (About, Phase 2) */
+
+  /* Accent — the ONLY accent. Teejay lavender, on-brand with Russodev purple */
+  --accent: #dad1ff; /* headings, links, wordmark, status dot */
+  --accent-deep: #8854fc; /* hover / interactive state (same purple family) */
+
+  /* Text */
+  --white: #ffffff;
+  --muted: #8a8a8a; /* body / paragraphs */
+  --dim: #575757; /* secondary labels */
+
+  /* Utilities */
+  --tag-bg: rgba(255, 255, 255, 0.2); /* category chips */
+  --border: rgba(255, 255, 255, 0.1); /* subtle dividers */
+  --border-btn: rgba(255, 255, 255, 0.3); /* outline CTA border */
+  --footer-bg: rgba(218, 209, 255, 0.17); /* translucent footer (Teejay) */
+  --pill-bg: rgba(15, 15, 15, 0.93); /* availability pill (Teejay) */
+
+  /* Layout */
+  --container-max: 1200px;
+  --nav-height: 80px;
+  --nav-px: 40px;
+}
